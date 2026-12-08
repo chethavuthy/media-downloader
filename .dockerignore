@@ -3,6 +3,10 @@ dist
 downloads
 temp
 .env
+.env.local
+.env.*.local
+cookies.txt
+*.cookies.txt
 .git
 .DS_Store
 *.log
